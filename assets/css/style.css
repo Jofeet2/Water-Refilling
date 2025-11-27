@@ -1,0 +1,128 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Suez+One&display=swap');
+/* ------------------- Body ------------------- */
+body, html {
+    height: 100%;
+    margin: 0;
+    overflow-x: hidden;
+    background-color: #FFFFFF!important;
+    scroll-behavior: smooth;
+  }
+section {
+    min-height: 100vh;
+    position: relative;
+}
+/* ------------------- Colors ------------------- */
+.bg-custom-success { /*3b2a43*/
+    background-color: #AAD7F6!important; 
+}
+/* ------------------- Navigation Bar ------------------- */
+.navbar {
+    position: fixed; /* or position: sticky; */
+    top: 0;
+    z-index: 1000; /* Adjust the z-index as needed */
+    width: 100%; /* Ensure the navbar spans the entire width */
+}
+.content {
+    padding-top: 40px; /* Adjust the value to match the height of the navbar */
+}
+a.navbar-brand {
+    font-family:'Suez One';
+    font-weight: 500;
+    font-size: 27px;
+    color: #013D67;
+    padding-left: 30px;
+}
+#offcanvasNavbar{
+    width: 60%;
+}
+#navbg{
+    background-color: #AAD7F6;
+}
+.nav-link{
+    background: #AAD7F6;
+    color: #013D67;
+    display: inline-block;
+    transition: background 0.4s, box-shadow 0.4s, color 0.4s;
+    font-family: 'Poppins';
+    font-weight: 600;
+    border-radius: 10px;
+    font-size: 14px;
+}   
+.offcanvas-header .btn-close {
+    margin-top: 19px;
+    margin-right: 2px;
+    margin-bottom: 30px;
+}
+.offcanvas-body .navbar-nav .nav-link {
+    font-size: 16px;
+}
+.offcanvas-header .btn-close-black {
+    color: #013D67!important;
+}
+/* Remove default Bootstrap styles for nav-link */
+.offcanvas-body .navbar-nav .nav-link {
+    padding: .5rem 1rem; /* Adjust padding as needed */
+    position: relative;
+    text-decoration: none;
+    color: #013D67; /* Adjust link color */
+    transition: color 0.3s; /* Smooth transition for text color */
+}
+
+/* Underline pseudo-element */
+.offcanvas-body .navbar-nav .nav-link::after {
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 2px; /* Thickness of the underline */
+    bottom: 0;
+    left: 0;
+    background-color: #013D67; /* Color of the underline */
+    transition: width 0.3s ease-out; /* Smooth transition for underline width */
+}
+
+/* Hover effect */
+.offcanvas-body .navbar-nav .nav-link:hover::after {
+    width: 100%; /* Full width on hover */
+}
+
+/* Active link styles (optional) */
+.offcanvas-body .navbar-nav .nav-link.active {
+    color: #013D67; /* Active link text color */
+}
+
+.offcanvas-body .navbar-nav .nav-link.active::after {
+    width: 100%; /* Full width for active link */
+}
+
+
+
+#offcanvas-body{
+    background-color: #AAD7F6!important;
+}
+.navbar-toggler-icon {
+    background: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='%23013D67' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e");
+}
+.navbar-toggler{
+    border:none;
+}
+/* ------------------- Larger Screens ------------------- */
+@media all and (min-width: 992px) {
+    .nav-link {
+        padding: 10px;
+        padding-left: 20px;
+    }
+}
+/* ------------------- Smaller Screens ------------------- */
+@media all and (max-width: 991px) {
+    .nav-link {
+        padding: 10px;
+        padding-left: 20px;
+        padding-right: 20px;
+        margin-bottom: 20px; 
+        margin-left: 20px; 
+    }
+}
+
+#custom-alert{
+    background-color: red;
+}

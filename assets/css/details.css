@@ -1,0 +1,135 @@
+/* Global Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 110vh;
+    background-color: #f0f0f0;
+    font-family: 'Poppins', sans-serif;
+}
+
+.Register {
+    width: 80%;
+    max-width: 500px; /* Adjusted maximum width */
+    background-color: #ffffff;
+    border: none;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1), 0 6px 6px rgba(0, 0, 0, 0.1);
+    border-radius: 20px;
+    padding: 10px;
+}
+
+.heading {
+    text-align: center;
+    color: #013d67;
+    font-family: 'Suez One', serif;
+    font-size: 20px;
+    margin-bottom: 20px;
+}
+
+.profile-card {
+    text-align: center;
+    color: #a9d6e5;
+    border-radius: 8px;
+    border: 2px solid rgba(255, 255, 255, .2);
+    backdrop-filter: blur(50px);
+    max-width: 1000px;
+    margin: auto;
+    padding: 20px;
+}
+
+.profile-card img {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    margin-bottom: 20px;
+}
+
+.profile-card h2 {
+    font-family: 'Suez One', serif;
+    color: #013d67;
+    margin-bottom: 20px;
+}
+
+.regform ul {
+    list-style: none;
+    padding: 0;
+}
+
+.regform li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.regform label {
+    flex: 1;
+    text-align: right;
+    margin-right: 20px;
+    color: #013d67;
+}
+
+.regform .input-wrapper {
+    flex: 2;
+    display: flex;
+    align-items: center;
+}
+
+.regform input {
+    width: 76%;
+    padding: 12px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    font-size: 16px;
+    transition: border-color 0.3s ease;
+}
+
+.regform input:focus {
+    border-color: #61a5c2;
+    outline: none;
+}
+
+.regform .edit-icon {
+    margin-left: 10px;
+    font-size: 18px;
+    cursor: pointer;
+}
+
+.button-text {
+    background-color: #61a5c2;
+    color: #fdfcfc;
+    border: none;
+    border-radius: 9px;
+    padding: 10px 24px;
+    font-family: 'Suez One', serif;
+    font-size: 18px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    width: 100%; /* Added to center the button */
+}
+
+.button-text:hover {
+    background-color: #013d67;
+}
+
+@media (min-width: 1200px) {
+    .Register {
+        width: 100%;
+    }
+}
+
+@media (max-width: 768px) {
+    .Register {
+        padding: 20px;
+    }
+
+    .regform input {
+        padding: 10px;
+    }
+}

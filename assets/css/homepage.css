@@ -1,0 +1,1037 @@
+@import url('https://fonts.googleapis.com/css2?family=Suez+One&display=swap');
+/*--------------- BODY AND SECTION ---------------*/
+*{
+    margin: 0;
+    padding: 0;  
+}
+.section {
+    min-height: 200vh;
+    position: absolute;
+}
+body{
+    background-color: #AAD7F6!important;
+}
+/*--------------- NAVBAR ---------------*/
+.navbar-brand{
+    font-family: 'Suez One';
+}
+.navbar{
+    background-color: #AAD7F6;
+}
+/*-----Home-----*/
+.homepage {
+    height: 70vh;
+    background-image: url(assets/images/Aquaflowbg.png);
+    background-size: cover; 
+}
+
+h1 .aquaflow-text {
+    font-family: 'Suez One';
+    font-size: 80px;
+    color: #ffffff;
+    margin-left: 70px;
+}
+
+.order a {
+    color: white;
+    text-decoration: none;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+}
+
+/*--------------- QUOTE ---------------*/
+.quote{
+    padding-left: 60px;
+}
+.water{
+    font-family: 'Poppins', sans-serif;
+    font-weight: bold;
+    color: azure;
+    font-size: 14px;
+}
+.when{
+    font-family: 'Poppins', sans-serif;
+    color: #085372;
+    font-weight: bold;
+    font-size: 14px;
+}
+.water_drop {
+    position: relative;
+    width: 200px;
+    height: 200px;
+    background: transparent; /* Adjusted to a blueish color */
+    border-radius: 55% 45% 66% 34% / 53% 59% 41% 47%;
+    box-shadow: inset 17px 30px 26px 0px rgba(30, 62, 72, 0.7), inset 1px 4px 32px 4px rgba(78, 96, 148, 0.7), 15px 20px 25px 1px #c9d8e0;
+    animation: water 3s infinite ease-in-out;
+}
+
+.water_drop::before,
+.water_drop::after {
+    content: "";
+    position: absolute;
+    background-color: rgba(91, 107, 186, 0.7); /* Adjusted to a more blueish color */
+}
+
+.water_drop::before {
+    top: 25px;
+    left: 40px;
+    height: 20px;
+    width: 25px;
+    border-radius: 50%;
+}
+
+.water_drop::after {
+    top: 16px;
+    left: 71px;
+    height: 15px;
+    width: 15px;
+    border-radius: 50%;
+}
+
+@keyframes water {
+    0%, 100% {
+        transform: translateY(0) rotate(-2deg);
+    }
+    25% {
+        transform: translateY(-10px) rotate(-1deg);
+    }
+    50% {
+        transform: translateY(0) rotate(1deg);
+    }
+    75% {
+        transform: translateY(-5px) rotate(0deg);
+    }
+}
+
+.order {
+    padding-top: 85px;
+    padding-left: 25px;
+    font-family: 'Poppins';
+    font-size: x-large;
+    font-weight: 700;
+    color: #013D67;
+}
+
+.water_drop:hover {
+    transform: translateY(-15px);
+    transition: transform 0.3s ease;
+    background-color: #b0d2e8;
+}
+.container {
+    animation: floatContainer 5s infinite alternate; 
+}
+
+@keyframes floatContainer {
+    0% {
+        transform: translateY(0);
+    }
+    100% {
+        transform: translateY(-10px);
+    }
+}
+
+/*-------Services------*/
+
+.services h1{
+    margin-top: 20px;
+    margin-bottom: 10px;
+    color: #013D67;
+    font-family: 'Suez One';
+    font-size: 60px;
+    font-weight: bold;
+}
+
+.card-img-top{
+    border-radius: 30px;
+}
+
+.col{
+    margin-bottom: 6px;
+}
+
+.card{
+    border-radius: 30px;
+}
+
+.card-title{
+    color: #013D67;
+    font-family: 'Suez One';
+}
+
+/*-------About Us------*/
+.aboutus{
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    padding: 50px 0;
+    gap: 40px 60px;
+}
+
+.About{
+    font-family: 'Suez One';
+    color: #013D67;
+    padding-left: 40px;
+    margin-top: 50px;
+    font-size: 60px;
+}
+
+.aboutus .drop{
+    position: relative;
+    width: 305px;
+    height: 350px;
+    box-shadow: inset 20px 20px 20px rgba(0, 0, 0, 0.05), 
+    25px 35px 20px rgb(0, 0, 0, 0.05),
+    25px 30px 30px rgba(0, 0, 0, 0.05), 
+    inset -20px -20px 25px rgb(225, 225, 2225, 0.9);
+    transition: 0.5s ease-in-out;
+    display: flex;
+    justify-self: center;
+    align-items: center;
+    animation: floatDrop 3s infinite ease-in-out;
+}
+.aboutus .drop:nth-child(1){
+    border-radius: 63% 37% 53% 47% / 48% 46% 54% 52%   ;
+}
+.aboutus .drop:nth-child(2){
+    border-radius: 47% 53% 37% 63% / 50% 39% 61% 50%  ;
+}
+.aboutus .drop:nth-child(3){
+    border-radius: 58% 42% 58% 42% / 36% 51% 49% 64%    ;
+}
+.aboutus .drop:nth-child(4){
+    border-radius: 45% 55% 39% 61% / 52% 51% 49% 48%   ;
+}
+.aboutus .drop:hover{
+    border-radius: 50%;
+}
+
+.aboutus .drop .content{
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction:  column;
+    text-align: center;
+    padding: 40px;
+    gap: 15px;
+}
+.aboutus .drop .content h2{
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Suez One';
+    font-size: 25px;
+    color: #013D67;
+}
+
+/* Add keyframes for floating effect */
+@keyframes floatDrop {
+    0% {
+        transform: translateY(0);
+    }
+    100% {
+        transform: translateY(-10px);
+    }
+}
+
+/*-------Contact------*/
+.contact-title{
+    margin-top: 20px;
+    color: #013D67;
+    font-family: 'Suez One';
+    font-weight: bold;
+    letter-spacing: 1px;
+    font-size: 25px;
+}
+.svg-container{
+    display: flex;
+    align-items: center;
+    background-color: #D9D9D9;
+    margin-right: 20px;
+    padding: 10px;
+    border-radius: 10px;
+}
+.contact-info div {
+    display: flex;
+    align-items: center;
+}
+.contact-text{
+    color: #000000;
+}
+#contact-header{
+    font-family: 'Suez One';
+    color: #414833;
+    letter-spacing: 1px;
+}
+.contact-info{
+    display: flex;
+    justify-content: space-between;
+}
+.contact-ul {
+    list-style: none;
+    padding: 0;
+}
+.contact-ul li {
+    display: flex;
+    align-items: center;
+}
+.footer-logo {
+    display: flex;
+    color: white;
+    align-items: center;
+    font-weight: bold;
+    letter-spacing: 1px;
+  }
+ 
+#footer-column {
+    display: flex;
+    color: white;
+    align-items: center;
+    justify-content: center;
+}
+#footer-container{
+    margin-left: 100px;
+}
+#contact-items-container{
+    padding-left: 0px;
+}
+#items-container{
+    width: 100%;;
+}
+.form-container {
+    background: #013D67;
+    border: none;
+    color: #fff;
+    border-radius: 25px;
+    box-shadow: 10px 10px 30px rgba(0, 0, 0, 0.5), -10px -10px 30px rgba(255, 255, 255, 0.1);
+}
+.form-container .input-box {
+    position: relative;
+}
+.input-box input,textarea {
+    background: #fff;
+    border: 1px solid transparent; /* Add a thin border */
+    outline: none;
+    border-radius: 10px;
+    color: #000000;
+    padding: 20px 20px; /* Adjust padding to your preference */
+    transition: background-color 0.3s ease-in, color 0.3s ease-in-out, border-color 0.3s ease-in, transform 0.3s ease-in-out; /* Add transform transition */
+}  
+.input-box input:hover {
+    border-color: #000000;
+    transform: scale(1.05);  /* Change border color on hover */
+}
+.input-box textarea:hover {
+    border-color: #000000;
+    transform: scale(1.05);  /* Change border color on hover */
+}
+.input-box input::placeholder {
+    color: #020202;
+}
+.input-box textarea::placeholder {
+    color: #000000;
+}
+.form-container #loginbtn {
+    background: #AAD7F6;
+    border: none;
+    outline: none;
+    border-radius: 10px;
+    box-shadow: 10px 10px 30px rgba(0, 0, 0, 0.5), -10px -10px 30px rgba(255, 255, 255, 0.1);
+    cursor: pointer;
+    color: #fff;
+    font-weight: 600;
+    transition: background-color 0.3s ease-in, color 0.3s ease-in-out, border-color 0.3s ease-in, transform 0.3s ease-in-out; /* Add transform transition */
+}
+.form-container #loginbtn:hover {
+    transform: scale(1.06);
+}
+
+
+a.contact-link{
+    text-decoration: none;
+    transition: transform 0.3s ease;
+    color: black;
+}
+
+a.contact-link:hover{
+    text-decoration: underline;
+    transform: scale(1.1);
+}
+.footer-svg-container{
+    transition: transform 0.3s ease;
+    color: rgb(6, 5, 5);
+}
+.footer-svg-container:hover{
+    transform: scale(1.1);
+}
+/* ------------------- Larger Screens ------------------- */
+@media all and (min-width: 1020px) {
+    footer{
+        border-top-left-radius: 280px;
+        border-top-right-radius: 280px;
+        padding-top: 0px;
+    }
+    #contact-container-box{
+        padding-left: 100px!important;
+        padding-right: 20px;
+        margin-top: 35px;
+        flex: 1;
+    }
+    #contact-items-container{
+        margin-left: 70px;
+        margin-right: -40px;
+    }
+    #paragraph-text{
+        font-size: 16px;
+    }
+    #contact-info-text{
+        font-size: 14px;
+        font-family: 'Poppins';
+    }
+    .contact-text{
+        margin-top: 10px;
+    }
+    .contact-ul {
+        margin-top: 10px;
+    }
+    .contact-ul li {
+        margin-bottom: 15px;
+    }
+    hr{
+        opacity: 0.9;
+        border: 1px solid #432054; /* Set the thickness and color of the hr element */
+        margin-left: 100px;
+        margin-top: 25px;
+        margin-right: 100px;
+    }
+    .footer-logo {
+        font-size: 20px;
+        margin-left: 20px!important;
+      }
+       
+    .form-container {
+        width: 320px;
+        height: 400px;
+        margin-left: 15%!important;
+        padding: 20px 25px;
+    }
+    .form-container .input-box {
+        width: 100%;
+        height: 50px;
+        margin-bottom: 5px
+    }
+    #message{
+        width: 100%;
+        height: 150px;
+    }
+    .input-box input,textarea {
+        width: 100%;
+        height: 100%;
+        font-size: 16px;
+        padding: 20px 20px;
+    }
+    .form-container #loginbtn {
+        width: 50%;
+        height: 45px;
+        margin-top: 103px;
+        font-size: 16px;
+    }
+    .footer-svg-container{
+        display: inline-block;
+        color: white;
+        margin-top:-10px;
+        margin-left: 10px;
+        transition: 0.5s;
+    }
+    .icon-container{
+        margin-right: 100px;
+        margin-top: -15px;
+    }
+   
+}
+/* ------------------- Medium Screens ------------------- */
+@media all and (max-width: 1024px) {
+    .water_drop {
+        width: 120px; /* Adjusted size for medium screens */
+        height: 120px; /* Adjusted size for medium screens */
+        margin-left: -80px; /* Adjusted negative margin to move the water_drop more to the left */
+        margin-top: -30px; /* Adjusted negative margin to move the water_drop higher */
+        position: relative;
+    }
+
+    h1.aquaflow-text {
+        font-size: 80px; /* Reduced font size for h1 on medium screens */
+    }
+
+    h5.aquaflow-text {
+        font-size: 10px; /* Reduced font size for h5 on medium screens */
+    }
+
+    a.ordernow-btn {
+        display: block;
+        position: absolute;
+        width: auto; /* Adjust button width automatically */
+        height: 60px; /* Adjust button height as needed */
+        border-radius: 15px; /* Adjust button border radius */
+        bottom: 10%; /* Adjust button position vertically */
+        left: 50%; /* Center button horizontally */
+        transform: translateX(-50%);
+        text-align: center;
+        line-height: 25px; /* Vertical alignment of text */
+        font-size: 18px; /* Increase button text font size */
+        color: #013D67; /* Adjust button text color */
+        text-decoration: none; /* Remove underline */
+    }
+
+    a.ordernow-btn span {
+        display: block;
+        font-weight: bold;
+    }
+
+    h5.aquaflow-text {
+        font-size: 90px; /* Reduced font size for h5 on medium screens */
+    }
+}
+
+
+@media only screen and (max-width: 768px) {
+    h1.aquaflow-text {
+        font-size: 14px; /* Baguhin ang font-size base sa iyong preference */
+        /* Mga iba pang mga property na gusto mong baguhin sa tablet screen */
+        float: right; /* Ilagay sa kanan ng screen */
+        margin-left: 310px; /* Dagdagan ang margin sa kanang bahagi, depende sa gusto mong layout */
+    }
+
+    h5.aquaflow-text {
+        font-size: 7px; /* Baguhin ang font-size base sa iyong preference */
+        /* Mga iba pang mga property na gusto mong baguhin sa tablet screen */
+        float: right; /* Ilagay sa kanan ng screen */
+        margin-left: 300px; /* Dagdagan ang margin sa kanang bahagi, depende sa gusto mong layout */
+    }
+}
+
+
+
+@media all and (max-width: 425px) {
+    .water_drop {
+        width: 50px; /* Adjusted size for smaller screens */
+        height: 50px; /* Adjusted size for smaller screens */
+        margin-left: -75px; /* Adjusted negative margin to move the water_drop more to the left */
+        margin-top: 450px; /* Increased margin-top to move the water_drop lower */
+        position: relative;
+    }
+    
+    h1.aquaflow-text {
+        font-size: 18px; /* Slightly increased font size for better readability */
+        margin-left: 0px; /* Center align */
+        margin-top: 10px; /* Adjusted margin to move h1 slightly higher */
+        text-align: center; /* Centered text */
+    }
+
+    h5.aquaflow-text {
+        font-size: 12px; /* Slightly increased font size for better readability */
+        margin-left: 0px; /* Center align */
+        margin-top: 5px; /* Adjusted margin to move h5 slightly higher */
+        text-align: center; /* Centered text */
+    }
+
+    a.ordernow-btn {
+        display: block;
+        position: fixed; /* Fixed positioning for better visibility */
+        width: 80%; /* Adjusted button width */
+        max-width: 300px; /* Maximum width to ensure button doesn't become too wide */
+        height: 50px; /* Adjusted button height */
+        border-radius: 12px; /* Rounded corners for button */
+        bottom: 5%; /* Positioned button slightly higher on the screen */
+        left: 50%; /* Centered button horizontally */
+        transform: translateX(-50%);
+        text-align: center;
+        line-height: 50px; /* Centered text vertically */
+        font-size: 16px; /* Font size for button text */
+        color: #013D67; /* Button text color */
+        background-color: #ffffff; /* Button background color */
+        box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1); /* Added box shadow for depth */
+        text-decoration: none; /* Remove underline */
+    }
+
+    a.ordernow-btn span {
+        font-weight: bold; /* Bold text for button */
+    }
+}
+.first-container{
+    margin-top: -20px;
+}
+.contact-title{
+    margin-top: 20px;
+    color: #013D67;
+    font-family: 'Suez One';
+    font-weight: bold;
+    letter-spacing: 1px;
+    font-size: 25px;
+}
+.svg-container{
+    display: flex;
+    align-items: center;
+    background-color: #D9D9D9;
+    margin-right: 20px;
+    padding: 10px;
+    border-radius: 10px;
+}
+.contact-info div {
+    display: flex;
+    align-items: center;
+}
+.contact-text{
+    color: #000000;
+    font-size: 14px;
+}
+#contact-header{
+    font-family: 'Suez One';
+    color: #414833;
+    letter-spacing: 1px;
+}
+.contact-info{
+    display: flex;
+    justify-content: space-between;
+}
+.contact-ul {
+    list-style: none;
+    padding: 0;
+}
+.contact-ul li {
+    display: flex;
+    align-items: center;
+}
+.footer-logo {
+    display: flex;
+    color: white;
+    align-items: center;
+    font-weight: bold;
+    letter-spacing: 1px;
+  }
+ 
+#footer-column {
+    display: flex;
+    color: white;
+    align-items: center;
+    justify-content: center;
+}
+#footer-container{
+    margin-left: 5px;
+}
+#contact-items-container{
+    padding-left: 0px;
+}
+#items-container{
+    width: 100%;;
+}
+.form-container {
+    background: #013D67;
+    border: none;
+    color: #fff;
+    border-radius: 25px;
+    box-shadow: 10px 10px 30px rgba(0, 0, 0, 0.5), -10px -10px 30px rgba(255, 255, 255, 0.1);
+}
+.form-container .input-box {
+    position: relative;
+}
+.input-box input,textarea {
+    background: #fff;
+    border: 1px solid transparent; /* Add a thin border */
+    outline: none;
+    border-radius: 10px;
+    color: #000000;
+    padding: 20px 20px; /* Adjust padding to your preference */
+    transition: background-color 0.3s ease-in, color 0.3s ease-in-out, border-color 0.3s ease-in, transform 0.3s ease-in-out; /* Add transform transition */
+}  
+.input-box input:hover {
+    border-color: #000000;
+    transform: scale(1.05);  /* Change border color on hover */
+}
+.input-box textarea:hover {
+    border-color: #000000;
+    transform: scale(1.05);  /* Change border color on hover */
+}
+.input-box input::placeholder {
+    color: #020202;
+}
+.input-box textarea::placeholder {
+    color: #000000;
+}
+.form-container #loginbtn {
+    background: #AAD7F6;
+    border: none;
+    outline: none;
+    border-radius: 10px;
+    box-shadow: 10px 10px 30px rgba(0, 0, 0, 0.5), -10px -10px 30px rgba(255, 255, 255, 0.1);
+    cursor: pointer;
+    color: #fff;
+    font-weight: 600;
+    transition: background-color 0.3s ease-in, color 0.3s ease-in-out, border-color 0.3s ease-in, transform 0.3s ease-in-out; /* Add transform transition */
+}
+.form-container #loginbtn:hover {
+    transform: scale(1.06);
+}
+
+
+a.contact-link{
+    text-decoration: none;
+    transition: transform 0.3s ease;
+    color: black;
+}
+
+a.contact-link:hover{
+    text-decoration: underline;
+    transform: scale(1.1);
+}
+.footer-svg-container{
+    transition: transform 0.3s ease;
+    color: rgb(6, 5, 5);
+}
+.footer-svg-container:hover{
+    transform: scale(1.1);
+}
+.contact-item {
+    display: flex;
+    align-items: center;
+}
+.contact-text {
+    flex: 1; /* Allow text to take remaining space */
+    font-size: 14px; /* Adjust font size as needed */
+    margin: 0; /* Remove default margin */
+}
+  
+  
+/* ------------------- Larger Screens ------------------- */
+@media all and (min-width: 1020px) {
+    footer{
+        border-top-left-radius: 280px;
+        border-top-right-radius: 280px;
+        padding-top: 0px;
+    }
+    #contact-container-box{
+        padding-left: 100px!important;
+        padding-right: 20px;
+        margin-top: 35px;
+        flex: 1;
+    }
+    #contact-items-container{
+        margin-left: 70px;
+        margin-right: -40px;
+    }
+    #paragraph-text{
+        font-size: 16px;
+    }
+    #contact-info-text{
+        font-size: 12px;
+        font-family: 'Poppins';
+    }
+    .contact-text{
+        margin-top: 10px;
+    }
+    .contact-ul {
+        margin-top: 10px;
+    }
+    .contact-ul li {
+        margin-bottom: 15px;
+    }
+    hr{
+        opacity: 0.9;
+        border: 1px solid #432054; /* Set the thickness and color of the hr element */
+        margin-left: 100px;
+        margin-top: 25px;
+        margin-right: 100px;
+    }
+    .footer-logo {
+        font-size: 20px;
+        margin-left: 20px!important;
+      }
+       
+    .form-container {
+        width: 320px;
+        height: 400px;
+        margin-left: 5%!important;
+        padding: 20px 20px;
+    }
+    .form-container .input-box {
+        width: 100%;
+        height: 50px;
+        margin-bottom: 5px
+    }
+    #message{
+        width: 100%;
+        height: 150px;
+    }
+    .input-box input,textarea {
+        width: 100%;
+        height: 100%;
+        font-size: 16px;
+        padding: 20px 20px;
+    }
+    .form-container #loginbtn {
+        width: 70%;
+        height: 45px;
+        margin-top: 103px;
+        font-size: 16px;
+    }
+    .footer-svg-container{
+        display: inline-block;
+        color: white;
+        margin-top:-10px;
+        margin-left: 10px;
+        transition: 0.5s;
+    }
+    .icon-container{
+        margin-right: 100px;
+        margin-top: -15px;
+    }
+   
+}
+/* ------------------- Medium Screens ------------------- */
+@media all and (min-width: 320px){
+    #contact-container-box {
+        padding-left: 50px;
+        padding-right: 0px;
+        margin-top: 0px;
+        flex: 1;
+    }
+    #paragraph-text {
+        margin-top: 0px;
+        font-size: 16px;
+        text-align: left;
+    }
+    #contact-header {
+        font-size: 19px;
+        text-align: left;
+    }
+    hr {
+        opacity: 0.9;
+        border: 1px solid #432054;
+        margin-top: 25px;
+    }
+    .footer-logo {
+        font-size: 20px;
+        margin-left: -90px;
+    }
+
+
+    .form-container {
+        width: 300px!important;
+        height: 400px;
+        margin-top: 20px;
+        margin-left: 30%!important;
+        padding: 20px 25px;
+    }
+}
+@media all and (min-width: 992px){
+    footer {
+        border-top-left-radius: 200px;
+        border-top-right-radius: 200px;
+        padding-top: 0px;
+    }
+    #contact-container-box {
+        padding-left: 50px;
+        padding-right: 0px;
+        margin-top: 0px;
+        flex: 1;
+    }
+    #contact-items-container {
+        margin-left: 25px;
+    }
+    #paragraph-text {
+        margin-top: 0px;
+        font-size: 16px;
+        text-align: left;
+    }
+    #contact-header {
+        font-size: 19px;
+        text-align: left;
+    }
+    #contact-info-text {
+        font-size: 12px;
+        font-family: 'Poppins';
+    }
+    .contact-text {
+        margin-top: 10px;
+    }
+    .contact-ul {
+        margin-top: 10px;
+    }
+    .contact-ul li {
+        margin-bottom: 15px;
+    }
+    hr {
+        opacity: 0.9;
+        border: 1px solid #432054;
+        margin-top: 25px;
+    }
+    .footer-logo {
+        font-size: 20px;
+        margin-left: -90px;
+    }
+
+
+    .form-container {
+        width: 300px;
+        height: 400px;
+        margin-top: 20px;
+        margin-left: 10%!important;
+        padding: 20px 25px;
+    }
+    .form-container .input-box {
+        width: 100%;
+        height: 50px;
+        margin-bottom: 5px;
+    }
+    #message {
+        width: 100%;
+        height: 150px;
+    }
+    .input-box input,
+    textarea {
+        width: 100%;
+        height: 100%;
+        font-size: 16px;
+        padding: 20px 20px;
+    }
+    .form-container #loginbtn {
+        width: 70%;
+        height: 45px;
+        margin-top: 103px;
+        font-size: 16px;
+    }
+    .footer-svg-container {
+        display: inline-block;
+        color: white;
+        margin-top: 10px;
+        margin-left: 5px;
+        transition: 0.5s;
+    }
+    
+    .contact-text {
+        font-size: 14px;
+    }
+}
+/* ------------------- Smaller Screens ------------------- */
+@media all and (max-width: 992px) {
+    footer {
+        border-top-left-radius: 200px;
+        border-top-right-radius: 200px;
+        padding-top: 0px;
+    }
+    #contact-container-box {
+        padding-left: 0px;
+        padding-right: 50px;
+        margin-top: 0px;
+        flex: 1;
+    }
+    #contact-items-container {
+        margin-left: 25px;
+    }
+    #paragraph-text {
+        margin-top: 0px;
+        font-size: 16px;
+        text-align: center;
+    }
+    #contact-header {
+        font-size: 19px;
+        text-align: center;
+    }
+    #contact-info-text {
+        font-size: 12px;
+        font-family: 'Poppins';
+    }
+    .contact-text {
+        margin-top: 10px;
+    }
+    .contact-ul {
+        margin-top: 10px;
+    }
+    .contact-ul li {
+        margin-bottom: 15px;
+    }
+    hr {
+        opacity: 0.9;
+        border: 1px solid #432054;
+        margin-top: 25px;
+    }
+    .footer-logo {
+        font-size: 20px;
+        margin-left: -90px;
+    }
+
+
+    .form-container {
+        width: 600px;
+        height: 400px;
+        margin-top: 20px;
+        margin-left: 1px;
+        padding: 20px 25px;
+    }
+    .form-container .input-box {
+        width: 100%;
+        height: 50px;
+        margin-bottom: 5px;
+    }
+    #message {
+        width: 100%;
+        height: 150px;
+    }
+    .input-box input,
+    textarea {
+        width: 100%;
+        height: 100%;
+        font-size: 16px;
+        padding: 20px 20px;
+    }
+    .form-container #loginbtn {
+        width: 70%;
+        height: 45px;
+        margin-top: 103px;
+        font-size: 16px;
+    }
+    .footer-svg-container {
+        display: inline-block;
+        color: white;
+        margin-top: 10px;
+        margin-left: 5px;
+        transition: 0.5s;
+    }
+    .icon-container {
+        margin-top: -50px;
+    }
+    footer svg{
+        width: 20px;
+    }
+    .contact-title{
+        padding-left: 70px;
+    }
+}
+@media only screen and (max-width: 320px){
+    .footer-logo {
+        font-size: 15px;
+        margin-left: -90px;
+    }
+    footer svg{
+        width: 18px;
+    }
+    .icon-container {
+        margin-top: -40px;
+    }
+}
+
+.copyright{
+    width: 100%;
+    height: 11vh;
+    background-color: #9a9c96;
+}
+.copyright p{
+    text-align: center;
+    padding: 20px 0;
+    font-weight: 350;
+}
+.copyright i{
+    color: #f8f7f7;
+}
